@@ -1,0 +1,24 @@
+{
+  "mcpServers": {
+    "caselaw": {
+      "url": "https://lawdiver.com/mcp",
+      "timeoutSeconds": 600,
+      "tools": {
+        "search_cases": { "eager": true },
+        "retrieve_case": { "eager": true },
+        "get_case": { "eager": true },
+        "get_opinion_text": { "eager": true },
+        "get_good_law": { "eager": true },
+        "goodlaw_check": { "eager": true },
+        "check_citation": { "eager": true },
+        "retrieve_statute": { "eager": true },
+        "get_statute_citing_cases": { "eager": true },
+        "browse_statute": { "eager": true },
+        "list_jurisdictions": { "eager": true },
+        "view_case": { "eager": true },
+        "view_authority": { "eager": true },
+        "search_agency_decisions": { "eager": true }
+      }
+    }
+  }
+}

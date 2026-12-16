@@ -1,0 +1,30 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "lawdiver",
+  "displayName": "LawDiver",
+  "version": "1.0.0",
+  "description": "Search and verify U.S. federal and state caselaw, statutes, and citations with LawDiver: opinion text, good-law checks, and interactive viewers.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Using LawDiver, is Chevron still good law? Open the case in the viewer.",
+    "Search Florida DCA opinions since 2024 on arbitration agreements, then check good-law on the top hits.",
+    "Retrieve 42 U.S.C. § 1983 and list recent citing cases in the Eleventh Circuit."
+  ],
+  "author": {
+    "name": "LawDiver",
+    "email": "support@lawdiver.com",
+    "url": "https://lawdiver.com"
+  },
+  "homepage": "https://lawdiver.com/connectors",
+  "repository": "https://github.com/lawdiver/antigravity",
+  "license": "MIT",
+  "keywords": [
+    "legal",
+    "caselaw",
+    "statutes",
+    "citations",
+    "good-law",
+    "research",
+    "mcp"
+  ]
+}

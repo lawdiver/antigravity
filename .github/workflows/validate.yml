@@ -1,0 +1,22 @@
+name: Validate plugin
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Structure checks
+        run: node .github/scripts/validate.mjs .
+      - name: Hook smoke test
+        run: echo '{"hook_event_name":"SessionStart"}' | node scripts/session-start.mjs | node -e "JSON.parse(require('fs').readFileSync(0,'utf8'))"
